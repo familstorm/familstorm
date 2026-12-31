@@ -7,6 +7,8 @@ I'm an independent developer in Nha Trang, Vietnam. I build websites, games and 
 ## See how I work
 
 - [ai-coding-setup-demo](https://github.com/familstorm/ai-coding-setup-demo): a Go project set up for Claude Code and Codex, with rules, task templates and one checked task that an agent completed
+- [ai-tool-rescue-demo](https://github.com/familstorm/ai-tool-rescue-demo): a tool that lost data without an error, with the diagnosis, a failing test and the fix
+- [workflow-automation-demo](https://github.com/familstorm/workflow-automation-demo): a form entry becomes a spreadsheet row and a chat message, with retries and an error log
 - [Shapering the Realms](https://games.hagdonit.dev/shapering-the-realm/): a hex puzzle game that runs in the browser
 
 ## Working with me
