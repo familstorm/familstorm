@@ -1,15 +1,16 @@
 # Hoa Pham
 
-I'm an independent developer in Nha Trang, Vietnam. I build websites, games and automation with Go, TypeScript, Next.js and PostgreSQL.
+I take AI-built apps and AI agents to production: access control, cost limits, releases that roll back, and backups that restore.
 
 **[familstorm.com](https://familstorm.com)** has my projects, services and contact details.
 
-## See how I work
+## Start here
 
-- [ai-coding-setup-demo](https://github.com/familstorm/ai-coding-setup-demo): a Go project set up for Claude Code and Codex, with rules, task templates and one checked task that an agent completed
-- [ai-tool-rescue-demo](https://github.com/familstorm/ai-tool-rescue-demo): a tool that lost data without an error, with the diagnosis, a failing test and the fix
+- [vibe-to-prod-demo](https://github.com/familstorm/vibe-to-prod-demo): an AI-built app with five launch problems, the tests that show them, the fixes, and a bad release that goes back by itself
+- [ai-agent-approval-demo](https://github.com/familstorm/ai-agent-approval-demo): an agent that sorts requests and drafts replies. Nothing is sent until a person approves that exact draft
 - [workflow-automation-demo](https://github.com/familstorm/workflow-automation-demo): a form entry becomes a spreadsheet row and a chat message, with retries and an error log
-- [Shapering the Realms](https://games.hagdonit.dev/shapering-the-realm/): a hex puzzle game that runs in the browser
+- [ai-tool-rescue-demo](https://github.com/familstorm/ai-tool-rescue-demo): a tool that lost data without an error, with the diagnosis, a failing test and the fix
+- [ai-coding-setup-demo](https://github.com/familstorm/ai-coding-setup-demo): a Go project set up for Claude Code and Codex
 
 ## Working with me
 
